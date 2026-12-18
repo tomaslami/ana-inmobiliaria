@@ -23,8 +23,8 @@ import plano701 from "@/images/emprendimiento/planos/piso7-701.jpg";
 /* ── Contacto directo ──────────────────────────────────────────────── */
 
 /* Todos los mensajes arrancan igual, así Ana sabe de un vistazo que la
-   consulta viene de la web y por qué emprendimiento; después va lo puntual. */
-const LEYENDA = "Hola Ana! Te escribo desde la web, por los departamentos en pozo de Heredia 1320 (Villa Ortúzar).";
+   consulta viene de Google y por qué emprendimiento; después va lo puntual. */
+const LEYENDA = "Hola Ana! Te escribo desde Google, por los departamentos en pozo de Heredia 1320 (Villa Ortúzar).";
 
 export const WA = {
   brochure: whatsapp(`${LEYENDA} ¿Me mandás el brochure completo?`),
